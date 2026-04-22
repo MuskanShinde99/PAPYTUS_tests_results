@@ -1,0 +1,32 @@
+# Data files
+*.csv
+*.fits
+*.npy
+*.xlsx
+*.docx
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Presentations / archives
+*.pptx
+*.zip
+
+# Folders
+PSF_fitting/
+Pictures/
+papylib/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Mac
+.DS_Store
